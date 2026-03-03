@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="akane.graphproject.controllers.MainController">
+    <BorderPane styleClass="border-pane">
+        <top>
+            <BorderPane styleClass="top-panel">
+                <left>
+                    <VBox styleClass="VBox-top">
+                        <Label text="Булевы функции" styleClass="label-large"/>
+                    </VBox>
+                </left>
+                <right>
+                    <VBox styleClass="VBox-top">
+                        <Button text="О команде" onAction="#showInfo" styleClass="info-open-button"/>
+                    </VBox>
+                </right>
+            </BorderPane>
+        </top>
+        <center>
+            <ScrollPane styleClass="scroll-pane-fit">
+                <GridPane fx:id="buttonsList" styleClass="grid-pane-main"/>
+            </ScrollPane>
+        </center>
+        <bottom>
+            <HBox styleClass="bottom-panel">
+                <Label text="Black Hawks Team"
+                       styleClass="label-footer"/>
+            </HBox>
+        </bottom>
+    </BorderPane>
+
+    <VBox fx:id="infoBox" styleClass="info-popup" visible="false">
+        <TextFlow textAlignment="JUSTIFY">
+            <Text fx:id="info"
+                  styleClass="info-label"/>
+        </TextFlow>
+        <Button text="Закрыть" onAction="#hideInfo" styleClass="info-close-button"/>
+    </VBox>
+</StackPane>

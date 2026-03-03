@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="akane.graphproject.controllers.Task6Controller"
+           stylesheets="@../css/styles.css">
+    <BorderPane styleClass="border-pane">
+        <top>
+            <BorderPane styleClass="top-panel">
+                <left>
+                    <VBox styleClass="VBox-top">
+                        <Button text="← В меню"
+                                onAction="#goToMainMenu"
+                                styleClass="menu-button"/>
+                    </VBox>
+                </left>
+                <center>
+                    <VBox styleClass="VBox-top">
+                        <Label text="Задача 9. Построение матрицы кратчайших путей."
+                               styleClass="label-large"/>
+                    </VBox>
+                </center>
+                <right>
+                    <VBox styleClass="VBox-top">
+                        <Button text="Информация"
+                                onAction="#showInfo"
+                                styleClass="info-open-button"/>
+                    </VBox>
+                </right>
+            </BorderPane>
+        </top>
+        <center>
+            <VBox styleClass="VBox-content">
+
+                <HBox styleClass="HBox">
+                    <RadioButton fx:id="adjacencyMatrixButton" text="Матрица смежности" styleClass="radioButton-large"/>
+                    <RadioButton fx:id="incidenceMatrixButton" text="Матрица инцидентности"
+                                 styleClass="radioButton-large"/>
+                    <RadioButton fx:id="adjacencyListButton" text="Список смежности" styleClass="radioButton-large"/>
+                </HBox>
+
+                <HBox styleClass="HBox">
+                    <TextArea fx:id="matrixField"
+                              styleClass="text-area-ans-big"
+                              HBox.hgrow="ALWAYS"
+                              editable="false"/>
+
+                </HBox>
+
+                <HBox styleClass="HBox">
+                    <Button text="Визуализировать граф"
+                            onAction="#showGraph"
+                            styleClass="button-large"
+                            HBox.hgrow="ALWAYS"/>
+                    <Button text="Физика"
+                            onAction="#graphViewSwitch"
+                            styleClass="button-large"
+                            HBox.hgrow="ALWAYS"/>
+                </HBox>
+
+                <HBox styleClass="HBox">
+                    <Button text="Построить пути"
+                            onAction="#buildPaths"
+                            styleClass="button-large"
+                            HBox.hgrow="ALWAYS"/>
+                </HBox>
+
+                <VBox fx:id="graphContainer" styleClass="VBox" minHeight="300"/>
+
+                <!--                <HBox styleClass="HBox">-->
+                <!--                    <Label text="DFS обход:" styleClass="label-large"/>-->
+                <!--                    <TextArea fx:id="resultLabel"-->
+                <!--                              editable="false"-->
+                <!--                              styleClass="text-area-ans"-->
+                <!--                              HBox.hgrow="ALWAYS"/>-->
+                <!--                </HBox>-->
+            </VBox>
+        </center>
+        <left>
+            <ListView fx:id="nav"
+                      styleClass="navbar"/>
+        </left>
+        <right>
+            <ListView styleClass="navbar"
+                      visible="false"/>
+        </right>
+    </BorderPane>
+
+    <VBox fx:id="infoBox"
+          styleClass="info-popup"
+          visible="false">
+        <TextFlow textAlignment="JUSTIFY">
+            <Text fx:id="info"
+                  styleClass="info-label"/>
+        </TextFlow>
+        <Button text="Закрыть"
+                onAction="#hideInfo"
+                styleClass="info-close-button"/>
+    </VBox>
+</StackPane>

@@ -1,0 +1,498 @@
+/*    -fx-background-color: #333333; !* font color *!*/
+/*    -fx-background-color: #76777c; !* font color *!*/
+/*    -fx-background-color: #d5d5d5; !* buttons *!*/
+/*    -fx-background-color: #f3f3f3; !* back main*!*/
+/*    -fx-background-color: #eef4ff; !* back tasks*!*/
+/*    -fx-background-color: #dae2ff; !* info panel *!*/
+/*    -fx-background-color: #abbafb; !* headers etc *!*/
+/*    -fx-background-color: #aac4c3; !* optional *!*/
+/*    -fx-background-color: #b0f19e; !* optional *!*/
+
+.root {
+    -fx-text-fill: #333333;
+    -fx-scale-x: 1;
+    -fx-scale-y: 1;
+}
+
+.button.button-task {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-background-color: #dae2ff;
+    -fx-text-fill: #333333;
+}
+
+.button.button-task:hover {
+    -fx-background-color: #aac4c3;
+    -fx-border-radius: 10;
+}
+
+.button.button-nav {
+    -fx-background-color: #dae2ff;
+    -fx-text-fill: #333333;
+}
+
+.button.button-nav.selected {
+    -fx-background-color: #b0f19e;
+    -fx-text-fill: #333333;
+}
+
+.button {
+    -fx-font-size: 16px;
+    -fx-padding: 10;
+    -fx-pref-width: 200;
+    -fx-pref-height: 50;
+    -fx-wrap-text: true;
+    -fx-background-color: #b0f19e;
+    -fx-background-radius: 10;
+    -fx-text-fill: #333333;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-transition: background-color 0.5s ease-in-out;
+}
+
+.button-large {
+    -fx-font-size: 18px;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 10px 40px;
+    -fx-text-fill: #333333;
+    -fx-max-width: 900;
+}
+
+.button-large:hover {
+    -fx-background-color: #aac4c3;
+}
+
+.button-small {
+    -fx-font-size: 12px;
+    -fx-padding: 8px 15px;
+    -fx-background-color: #b0f19e;
+    -fx-text-fill: #333333;
+    -fx-max-width: 900;
+}
+
+.button-small:hover {
+    -fx-background-color: #aac4c3;
+    -fx-border-radius: 10;
+}
+
+.menu-button {
+    -fx-background-color: #dae2ff;
+    -fx-text-fill: #333333;
+}
+
+.menu-button:hover {
+    -fx-background-color: #aac4c3;
+    -fx-border-radius: 10;
+}
+
+.info-open-button {
+    -fx-background-color: #dae2ff;
+    -fx-text-fill: #333333;
+}
+
+.info-open-button:hover {
+    -fx-background-color: #aac4c3;
+    -fx-border-radius: 10;
+}
+
+.info-close-button {
+    -fx-background-color: #333333;
+    -fx-text-fill: #f3f3f3;
+}
+
+.info-close-button:hover {
+    -fx-background-color: #aac4c3;
+    -fx-border-radius: 10;
+    -fx-text-fill: #333333;
+}
+
+.radioButton {
+    -fx-font-size: 16px;
+    -fx-wrap-text: true;
+}
+
+.radioButton-large {
+    -fx-font-size: 24px;
+    -fx-wrap-text: true;
+    -fx-max-width: 600;
+}
+
+
+.label {
+    -fx-font-size: 18px;
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-transition: background-color 0.5s ease-in-out;
+}
+
+.label-mini {
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+    -fx-text-fill: #76777c;
+    -fx-spacing: 10;
+}
+
+.label-large {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.label-footer {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 20;
+}
+
+.label-description {
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+    -fx-wrap-text: true;
+    -fx-text-fill: #76777c;
+    -fx-padding: 10;
+}
+
+.info-label {
+    -fx-font-size: 24px;
+    -fx-wrap-text: true;
+    -fx-text-fill: #76777c;
+}
+
+.text-field {
+    -fx-font-size: 16px;
+}
+
+.text-field-big {
+    -fx-font-size: 24px;
+}
+
+.text-area {
+    -fx-font-size: 16px;
+    -fx-border-color: #aac4c3;
+    -fx-border-width: 2px;
+    -fx-wrap-text: true;
+}
+
+.text-area-ans {
+    -fx-font-size: 24px;
+    -fx-border-color: #aac4c3;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-pref-height: 95;
+    -fx-pref-width: 300;
+    -fx-wrap-text: true;
+}
+
+.text-area-ans-big {
+    -fx-font-size: 24px;
+    -fx-border-color: #aac4c3;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-pref-height: 150;
+    -fx-pref-width: 300;
+    -fx-wrap-text: true;
+}
+
+.Pane {
+    -fx-pref-width: 220;
+}
+
+.info-pane {
+    -fx-max-width: 800;
+    -fx-min-width: 200;
+    -fx-pref-width: -1;
+    -fx-pref-height: -1;
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+    -fx-border-color: #aac4c3;
+    -fx-border-width: 2px;
+    -fx-padding: 10;
+    -fx-alignment: center;
+    -fx-visible: false;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 0);
+}
+
+.info-popup {
+    -fx-background-color: #dae2ff;
+    -fx-background-radius: 15;
+    -fx-padding: 35px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0, 0, 2);
+    -fx-max-width: 900;
+    -fx-max-height: 650;
+    -fx-alignment: center;
+    -fx-spacing: 20;
+}
+
+.VBox {
+    -fx-alignment: CENTER;
+    -fx-spacing: 25;
+}
+
+.VBox-content {
+    -fx-alignment: CENTER;
+    -fx-padding: 20;
+    -fx-max-width: 900;
+    -fx-spacing: 25;
+}
+
+.VBox-top {
+    -fx-alignment: CENTER;
+    -fx-padding: 20;
+    -fx-max-width: 900;
+}
+
+.HBox {
+    -fx-alignment: center;
+    -fx-spacing: 20;
+}
+
+.HBox-not-alignment {
+    -fx-spacing: 20;
+    -fx-padding: 20;
+}
+
+.BorderPane {
+    -fx-background-color: #649991;
+}
+
+.top-panel {
+    -fx-background-color: #abbafb;
+    -fx-pref-height: 90;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-transition: background-color 0.5s ease-in-out;
+}
+
+.bottom-panel {
+    -fx-background-color: #abbafb;
+    -fx-pref-height: 50;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-transition: background-color 0.5s ease-in-out;
+}
+
+.scroll-pane-fit {
+    -fx-fit-to-width: true;
+    -fx-fit-to-height: true;
+}
+
+.grid-pane-main {
+    -fx-vgap: 20;
+    -fx-hgap: 20;
+    -fx-padding: 20;
+    -fx-fit-to-width: true;
+    -fx-fit-to-height: true;
+    -fx-background-color: #f3f3f3;
+}
+
+.GridPane {
+    -fx-vgap: 15;
+    -fx-hgap: 15;
+}
+
+.choice-box {
+    -fx-background-color: #f0f0f0;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 10px;
+    -fx-padding: 10px;
+    -fx-font-size: 16px;
+}
+
+.check-combo-box {
+    -fx-font-size: 24px;
+}
+
+.top-background {
+    -fx-background-color: #f1b59e;
+}
+
+.main-background {
+    -fx-background-color: #000000;
+    -fx-background-image: url("../../../../../../../GraphProject/src/main/resources/akane/graphproject/images/icon.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+}
+
+.pane-center-name {
+    -fx-alignment: center;
+}
+
+.navbar {
+    -fx-background-color: #abbafb;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-transition: background-color 0.5s ease-in-out;
+}
+
+.navbar .list-cell {
+    -fx-background-color: #abbafb;
+    -fx-padding: 11;
+    -fx-alignment: center;
+}
+
+.navbar .list-cell:hover {
+    -fx-background-color: #76777c;
+    -fx-cursor: hand;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+}
+
+.navbar .list-cell:focused {
+    -fx-background-color: #abbafb;
+}
+
+.navbar .scroll-bar {
+    -fx-background-color: #333333;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.navbar .scroll-bar .thumb {
+    -fx-background-color: #888888;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.border-pane {
+    -fx-background-color: #eef4ff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+    -fx-transition: background-color 0.5s ease-in-out;
+}
+
+
+/*
+STYLESHEET FOR SMARTGRAPH VISUALIZATION.
+
+For your customization, please see:
+https://openjfx.io/javadoc/19/javafx.graphics/javafx/scene/doc-files/cssref.html
+
+And know that:
+- The drawing area itself is of type Pane, which is an extension of Region;
+- A vertex is of type Shape;
+- The edges are of type Line and CubicLine;
+- The labels are of type Text, and;
+- The arrows are of type Path.
+
+This should help you understand which styles you can apply.
+*/
+
+.graph {
+    -fx-background-color: #F4FFFB;
+    /* you can use -fx-background-image to set a background image */
+}
+
+.vertex {
+    -fx-stroke-width: 3;
+    -fx-stroke: #61B5F1;
+    -fx-stroke-type: inside; /* you should keep this if using arrows */
+    -fx-fill: #B1DFF7;
+}
+
+.vertex:hover { /* pseudo-classes also work */
+    /*-fx-cursor: default; */ /* You can use this style to override the hand/move cursors while hovering. */
+    -fx-stroke-width: 4;
+}
+
+.vertex-label {
+    -fx-font: bold 8pt "sans-serif";
+}
+
+.vertex-highlight {
+    -fx-stroke-width: 5;
+    -fx-stroke: #FF0000;
+    -fx-fill: #FFCCCB;
+}
+
+.edge {
+    -fx-stroke-width: 2;
+    -fx-stroke: #FF6D66;
+    -fx-stroke-dash-array: 2 5 2 5; /* remove for clean lines */
+    -fx-fill: transparent; /* important to keep for curved edges */
+    -fx-stroke-line-cap: round;
+    -fx-opacity: 0.8;
+}
+
+.edge-loop {
+    -fx-stroke-width: 2;
+    -fx-stroke: #4472C4; /* Синий цвет */
+    -fx-fill: transparent;
+    -fx-stroke-line-cap: round;
+    -fx-opacity: 0.8;
+}
+
+.edge-highlight {
+    -fx-stroke: #FBBC05;
+    -fx-stroke-width: 3;
+}
+
+.edge:hover {
+    -fx-stroke-width: 3;
+}
+
+.edge-label {
+    -fx-font: normal 5pt "sans-serif";
+}
+
+/* Since version 2.0.0-rc2 this style is cumulatively applied to arrows, after the "edge" class.
+ * Use to, e.g., to remove the dash effect (that will not look good in arrows).
+ * Afterwards, styles applied to the edges are propagated to the respective arrows. You can, however, apply
+ * specific styles to the arrows programmatically. See example programs.
+ */
+.arrow {
+    -fx-stroke-dash-array: none;
+    -fx-stroke-width: 2;
+    -fx-stroke: #FF6D66;
+    -fx-opacity: 0.8;
+}
+
+.arrow-loop {
+    -fx-stroke-width: 2;
+    -fx-stroke: #4472C4;
+    -fx-opacity: 0.8;
+}
+
+/* Custom vertex class. If you use node.setStyleClass("myVertex"), any previous styling
+ * will be overwritten. If you use node.addStyleClass("myVertex"), the styles are applied
+ * cumulatively; in the later case, any properties not wanted from the default "vertex" class
+ * must be overwritten.
+ */
+.myVertex {
+    -fx-stroke-width: 4;
+    -fx-stroke: green;
+    -fx-stroke-type: inside; /* you should keep this if using arrows */
+    -fx-fill: yellowgreen;
+}
+
+/* Custom edge class. The same above logic applies to edges.
+ */
+.myEdge {
+    -fx-stroke-width: 2;
+    -fx-stroke: red;
+    -fx-opacity: 1;
+    -fx-fill: transparent; /* important to keep for curved edges */
+}
+
+.graph-container {
+    -fx-border-color: #dae2ff;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-padding: 10px;
+}
+
+.stylable-vertex.highlight {
+    -fx-background-color: gold;
+}
+
+.stylable-edge.highlight {
+    -fx-stroke: gold;
+    -fx-stroke-width: 3;
+}
+
+
+/*.vertex { -fx-fill: #cccccc; }*/
+/*.color0 { -fx-fill: #e6194b; }*/
+/*.color1 { -fx-fill: #3cb44b; }*/
+/*.color2 { -fx-fill: #ffe119; }*/
+/*.color3 { -fx-fill: #4363d8; }*/
+/*.color4 { -fx-fill: #f58231; }*/
+/*.color5 { -fx-fill: #911eb4; }*/
